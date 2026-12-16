@@ -47,8 +47,12 @@ if [ "$UPDATE_CONFIG_DONE" -lt 3 ]; then
         xfconf-query -c xfce4-keyboard-shortcuts -p "/commands/custom/<Super>m" -n -t string -s qubes-app-menu
     fi
 fi
+if [ "$UPDATE_CONFIG_DONE" -lt 4 ]; then
+    # same key as <Primary><Alt>l, so Ctrl+Alt+L logged out instead of locking
+    reset_xfcommand_if_default "<Control><Alt>L" "xfce4-session-logout"
+fi
 
-UPDATE_CONFIG_DONE=3
+UPDATE_CONFIG_DONE=4
 echo "$UPDATE_CONFIG_DONE" > "$UPDATE_CONFIG_DONE_FILE" 
 } 3>&-
 # vim: set ft=sh ff=unix fenc=UTF-8 eol sw=4 ts=4 sts=4 et:
