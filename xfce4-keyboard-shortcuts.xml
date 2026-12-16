@@ -18,7 +18,6 @@
       <property name="&lt;Super&gt;m" type="string" value="qubes-app-menu"/>
       <property name="&lt;Primary&gt;Escape" type="string" value="xfdesktop --menu"/>
       <property name="XF86LogOff" type="string" value="xfce4-session-logout"/>
-      <property name="&lt;Control&gt;&lt;Alt&gt;L" type="string" value="xfce4-session-logout"/>
       <property name="Print" type="string" value="xfce4-screenshooter -f"/>
       <property name="&lt;Alt&gt;Print" type="string" value="xfce4-screenshooter -w"/>
       <property name="XF86Terminal" type="string" value="xfce4-terminal"/>
